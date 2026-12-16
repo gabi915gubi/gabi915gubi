@@ -10,7 +10,7 @@ Gosto de tecnologia e programação e estou sempre buscando aprender coisas nova
 
 ### TudoAqui — Catálogo de Produtos
 
-Aplicação web de catálogo de produtos, desenvolvida e publicada para apresentar produtos em uma vitrine online. Conta com painel administrativo para gerenciamento de conteúdo e funcionalidade de contato pelo WhatsApp, sem realizar vendas diretamente pelo site.
+Aplicação web de catálogo de produtos, desenvolvida e publicada como uma vitrine online, sem e-commerce, com painel administrativo para gerenciamento de conteúdo e funcionalidade de contato pelo WhatsApp.
 
 **Principais tecnologias e recursos:**
 
@@ -23,16 +23,15 @@ Aplicação web de catálogo de produtos, desenvolvida e publicada para apresent
 
 ---
 
-## 📚 O que já pratiquei
+## 📚 Tecnologias e práticas
 
-- **Desenvolvimento web:** criação de páginas e interfaces com HTML, CSS e JavaScript.
-- **Back-end:** desenvolvimento de funcionalidades com PHP e aplicações com Python e FastAPI.
-- **Autenticação:** implementação de login, sessões e cookies.
-- **Banco de dados:** operações CRUD com SQLite e integração com MongoDB.
-- **APIs:** consumo de serviços utilizando `fetch` e `async/await`.
-- **Interfaces gráficas:** criação de aplicações com Tkinter.
-- **Outros recursos:** formulários de contato, geração de relatórios em PDF e criação de QR Codes.
-- **Ambientes e versionamento:** utilização de Docker, Git e GitHub em projetos.
+- **Desenvolvimento web:** HTML, CSS e JavaScript.
+- **Programação:** Python e PHP.
+- **Back-end:** Python com FastAPI e funcionalidades de autenticação.
+- **Banco de dados:** SQLite e MongoDB.
+- **Integração com APIs:** utilização de `fetch` e `async/await`.
+- **Desenvolvimento de aplicações:** interfaces gráficas, operações CRUD e geração de documentos e QR Codes.
+- **Ferramentas:** Docker, Git e GitHub.
 
 ---
 
