@@ -10,28 +10,16 @@ Gosto de tecnologia e programação, principalmente de transformar ideias em pro
 
 ### TudoAqui — Catálogo de Produtos
 
-Aplicação web desenvolvida e publicada para funcionar como uma vitrine online de produtos, sem e-commerce, com painel administrativo para gerenciamento de conteúdo e contato pelo WhatsApp.
+Aplicação web desenvolvida e publicada como uma vitrine online de produtos, sem e-commerce, com painel administrativo para gerenciamento de conteúdo e funcionalidade de contato pelo WhatsApp.
 
 **Principais tecnologias e recursos:**
+
 - Front-end com HTML, CSS e JavaScript.
 - Back-end desenvolvido com Python e FastAPI.
 - Banco de dados MongoDB.
 - Autenticação e gerenciamento administrativo.
 - Integração com serviços de e-mail.
 - Estrutura de aplicação com Docker.
-
----
-
-## 💻 Outros projetos
-
-### [Sistema de Estacionamento](https://github.com/gabi915gubi/sistema-estacionamento)
-Sistema de controle de estacionamento desenvolvido em Python, com Tkinter e SQLite. Inclui cálculo de valores e geração de relatórios em PDF.
-
-### [Recibo com QR Code](https://github.com/gabi915gubi/recibo-codigo-qr)
-Sistema CRUD de pagamentos desenvolvido em Python, com Tkinter e SQLite, incluindo geração de recibos e QR Codes.
-
-### [Portfólio Pessoal](https://github.com/gabi915gubi/portfolio)
-Portfólio desenvolvido com HTML, CSS e JavaScript, incluindo consumo de APIs.
 
 ---
 
