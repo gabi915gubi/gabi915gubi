@@ -2,7 +2,7 @@
 
 🎓 Estudante de **Desenvolvimento de Sistemas** na Proz, em Divinópolis (MG).
 
-Gosto de tecnologia e programação, principalmente de transformar ideias em projetos web funcionais. Estou sempre buscando aprender coisas novas e aprimorar minhas habilidades no desenvolvimento de software.
+Gosto de tecnologia e programação e estou sempre buscando aprender coisas novas. Procuro desenvolver minhas habilidades, colocar conhecimentos em prática por meio de projetos e explorar diferentes possibilidades na área da tecnologia.
 
 ---
 
@@ -10,7 +10,7 @@ Gosto de tecnologia e programação, principalmente de transformar ideias em pro
 
 ### TudoAqui — Catálogo de Produtos
 
-Aplicação web desenvolvida e publicada como uma vitrine online de produtos, sem e-commerce, com painel administrativo para gerenciamento de conteúdo e funcionalidade de contato pelo WhatsApp.
+Aplicação web de catálogo de produtos, desenvolvida e publicada para apresentar produtos em uma vitrine online. Conta com painel administrativo para gerenciamento de conteúdo e funcionalidade de contato pelo WhatsApp, sem realizar vendas diretamente pelo site.
 
 **Principais tecnologias e recursos:**
 
@@ -23,15 +23,16 @@ Aplicação web desenvolvida e publicada como uma vitrine online de produtos, se
 
 ---
 
-## 📚 Conhecimentos e experiências
+## 📚 O que já pratiquei
 
-- **Desenvolvimento web:** HTML, CSS, JavaScript e PHP.
-- **Back-end:** Python, FastAPI, autenticação, sessões e cookies.
+- **Desenvolvimento web:** criação de páginas e interfaces com HTML, CSS e JavaScript.
+- **Back-end:** desenvolvimento de funcionalidades com PHP e aplicações com Python e FastAPI.
+- **Autenticação:** implementação de login, sessões e cookies.
 - **Banco de dados:** operações CRUD com SQLite e integração com MongoDB.
-- **APIs:** consumo de serviços com `fetch` e `async/await`.
-- **Interfaces gráficas:** desenvolvimento com Tkinter.
+- **APIs:** consumo de serviços utilizando `fetch` e `async/await`.
+- **Interfaces gráficas:** criação de aplicações com Tkinter.
 - **Outros recursos:** formulários de contato, geração de relatórios em PDF e criação de QR Codes.
-- **Versionamento:** Git e GitHub.
+- **Ambientes e versionamento:** utilização de Docker, Git e GitHub em projetos.
 
 ---
 
